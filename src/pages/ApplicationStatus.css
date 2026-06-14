@@ -1,0 +1,43 @@
+.status-page {
+  min-height: 100vh;
+  padding: 120px 40px 40px;
+  background-color: #f4f4f4;
+  text-align: center;
+}
+
+.status-page h1 {
+  color: black;
+  font-size: 36px;
+  margin-bottom: 30px;
+}
+
+.status-page p {
+  color: #222;
+  font-size: 18px;
+}
+
+.status-card {
+  width: 400px;
+  background-color: white;
+  margin: 20px auto;
+  padding: 25px;
+  border-radius: 12px;
+  text-align: left;
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.status-card h2 {
+  color: black;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.status-card p {
+  color: #222;
+  font-size: 18px;
+  margin: 10px 0;
+}
+
+.status-card strong {
+  color: black;
+}

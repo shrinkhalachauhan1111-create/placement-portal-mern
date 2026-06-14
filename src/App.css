@@ -1,0 +1,131 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f8;
+}
+
+.register-container {
+  width: 400px;
+  margin: 80px auto;
+  color:#111827;
+  background-color: white;
+  padding: 30px;
+  border-radius: 10px;
+}
+
+.register-container h2 {
+  color:black;
+  text-align: center;
+  margin-bottom: 20px;
+  font-weight:bold;
+  margin-bottom: 25px;
+}
+
+.register-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.register-form input {
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.register-form button {
+  padding: 12px;
+  background-color: #2563eb;
+  color: black;
+  border: none;
+  border-radius: 5px;
+}
+.home-container {
+  color: #111827;
+  text-align: center;
+  margin-top: 120px;
+}
+
+.home-container h1 {
+  color: #111827;
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+
+.home-container p {
+  color: #111827;
+  font-size: 20px;
+}
+.navbar {
+  width: 100%;
+  background-color: #111827;
+  color: blue;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+.nav-links a:hover {
+  color: #60a5fa;
+}
+.dashboard-container {
+  text-align: center;
+  margin-top: 80px;
+  color: #111827;
+}
+
+.dashboard-container h2 {
+  font-size: 32px;
+  margin-bottom: 10px;
+  color:black;
+}
+
+.dashboard-card {
+  background-color: white;
+  color: #111827;
+  width: 350px;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.dashboard-card h3 {
+  margin-bottom: 10px;
+}
+main h1,
+main h2,
+main p {
+  color: black;
+}
+.dashboard-container h1,
+.dashboard-card h2,
+.dashboard-card p,
+.profile-card h1,
+.profile-card p,
+.jobs-page h1,
+.job-card h2,
+.job-card p {
+  color: black;
+}
+body {
+  margin: 0;
+  overflow-x: hidden;
+}
